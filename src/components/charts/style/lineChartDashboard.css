@@ -1,0 +1,78 @@
+.linechart-container {
+  width: 100%;
+  padding: 20px;
+  display: flex;
+  justify-content: center;
+  
+}
+
+.line-card {
+  width: 100%;
+  max-width: 100%;
+  background-color: #16113a;
+  border-radius: 12px;
+  color: white;
+  padding: 80px 15px;
+  box-sizing: border-box;
+  
+}
+
+/* Title Styling */
+.line-card h1 {
+  font-size: 22px;
+  font-weight: 600;
+  margin-bottom: 15px;
+}
+
+/* -------------------- RESPONSIVE BREAKPOINTS -------------------- */
+
+/* ✅ Large Laptops (1200px ↓) */
+@media (max-width: 1200px) {
+  .line-card {
+    padding: 18px;
+  }
+}
+
+/* ✅ Tablets (992px ↓) */
+@media (max-width: 992px) {
+  .linechart-container {
+    padding: 15px;
+  }
+
+  .line-card h1 {
+    font-size: 20px;
+  }
+}
+
+/* ✅ Medium/Small Tablets (768px ↓) */
+@media (max-width: 768px) {
+  .line-card {
+    padding: 15px;
+  }
+
+  .line-card h1 {
+    font-size: 18px;
+  }
+}
+
+/* ✅ Mobile (576px ↓) */
+@media (max-width: 576px) {
+  .linechart-container {
+    padding: 10px;
+  }
+
+  .line-card {
+    padding: 12px;
+  }
+
+  .line-card h1 {
+    font-size: 16px;
+  }
+}
+
+/* ✅ Extra Small Phones (400px ↓) */
+@media (max-width: 400px) {
+  .line-card h1 {
+    font-size: 1
+  }
+}

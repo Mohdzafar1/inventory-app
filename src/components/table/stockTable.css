@@ -1,0 +1,75 @@
+.container-stock {
+  padding: 20px;
+}
+
+/* Card Style */
+.table-stock {
+  width: 100%;
+  max-width: 1200px;
+  background: #16113a;
+  padding: 25px;
+  border-radius: 12px;
+  color: white;
+  box-shadow: 0px 0px 12px rgba(0,0,0,0.4);
+  border: 1px solid rgba(255,255,255,0.05);
+}
+
+/* Heading */
+.table-stock h4 {
+  font-size: 24px;
+  font-weight: 600;
+  margin-bottom: 18px;
+}
+
+/* Scroll Wrapper (for small screens) */
+.table-wrapper {
+  overflow-x: auto;
+}
+
+/* Table Styling */
+.table-stock table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 15px;
+}
+
+/* Table Header */
+.table-stock th {
+  background: #1f1a47;
+  padding: 14px 12px;
+  font-weight: 600;
+  color: #dad9ff;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+/* Table Cells */
+.table-stock td {
+  padding: 14px 12px;
+  border-bottom: 1px solid #2b2557;
+  color: #e4e4ff;
+}
+
+/* Hover effect row */
+.table-stock tbody tr:hover {
+  background: #221d49;
+  transition: 0.3s;
+  cursor: pointer;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .table-stock {
+    padding: 18px;
+  }
+
+  .table-stock h4 {
+    font-size: 20px;
+  }
+
+  .table-stock th,
+  .table-stock td {
+    padding: 10px;
+    font-size: 14px;
+  }
+}

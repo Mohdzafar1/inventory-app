@@ -1,0 +1,18 @@
+.layout-wrapper {
+  display: flex;
+  width: 100%;
+  height: 100vh;
+}
+
+.main-content {
+  flex: 1;
+  background: #0d0b26;
+  color: #fff;
+  display: flex;
+  flex-direction: column;
+}
+
+.page-content {
+  padding: 25px;
+  overflow-y: auto;
+}

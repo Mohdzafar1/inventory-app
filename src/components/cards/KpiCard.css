@@ -1,0 +1,77 @@
+.container-card {
+  padding: 30px;
+}
+
+/* KPI CARD WRAPPER */
+.main-card {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+}
+
+/* CARD STYLE */
+.card-item {
+  flex: 1;
+  min-width: 250px;
+  max-width: calc(25% - 20px);
+  background: linear-gradient(135deg, #1a1640, #0f0b28);
+  border-radius: 14px;
+  text-align: center;
+  color: #fff;
+  padding: 40px 20px;
+  box-sizing: border-box;
+  position: relative;
+
+  /* ✅ Shadow */
+  box-shadow: 0 6px 18px rgba(0,0,0,0.35);
+
+  /* ✅ Smooth Hover Animation */
+  transition: all 0.35s ease;
+}
+.kpi-icon {
+  font-size: 40px;
+  margin-bottom: 12px;
+  color: #7aa5ff;
+  transition: 0.3s;
+}
+
+.card-item:hover .kpi-icon {
+  color: #ffffff;
+}
+
+
+/* Card Hover Effect */
+.card-item:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 14px 28px rgba(40, 60, 255, 0.35);
+  background: linear-gradient(135deg, #2c2773, #131039);
+}
+
+/* Text Styling */
+.card-item h3 {
+  font-size: 20px;
+  font-weight: 600;
+  margin: 6px 0;
+}
+
+/* Desktop → 3 Cards */
+@media (max-width: 1199px) {
+  .card-item {
+    max-width: calc(33.33% - 20px);
+  }
+}
+
+/* Tablet → 2 Cards */
+@media (max-width: 991px) {
+  .card-item {
+    max-width: calc(50% - 20px);
+  }
+}
+
+/* Mobile → 1 Card */
+@media (max-width: 576px) {
+  .card-item {
+    max-width: 100%;
+    min-width: 100%;
+  }
+}

@@ -1,0 +1,101 @@
+.dashboard-container {
+  display: flex;
+  width: 100%;
+}
+
+/* ---------- SIDEBAR ------------ */
+.dashboard-sidebar {
+  width: 260px;
+  height: 100vh;
+  position: fixed;
+  background-color: #111827;
+  transition: 0.3s ease-in-out;
+}
+
+.dashboard-main-content {
+  margin-left: 260px;
+  width: calc(100% - 250px);
+  height: 100vh;
+  overflow-y: auto;
+  background-color: #111827;
+  color: #fff;
+}
+
+/* KPI & Chart Container */
+.dashboard-main {
+  padding: 20px;
+}
+
+/* Charts container */
+.carts-dashboard {
+  display: flex;
+  gap: 20px;
+  flex-wrap: wrap; /* allows wrapping */
+  margin-top: 20px;
+}
+
+/* Line chart takes most space */
+.line-dashboard {
+  flex: 1; /* take available width */
+  min-width: 300px;
+}
+
+/* Pie chart fixed width */
+.pie-dashboard {
+  width: 350px;
+  min-width: 260px;
+}
+
+/* ---------------- RESPONSIVE BREAKPOINTS ---------------- */
+@media (max-width: 992px) {
+  .carts-dashboard {
+    flex-direction: column; /* ✅ Stack Line chart & Pie chart */
+  }
+
+  .line-dashboard,
+  .pie-dashboard {
+    width: 100% !important;
+  }
+}
+/* Tablet View */
+@media (max-width: 992px) {
+  .dashboard-sidebar {
+    transform: translateX(-100%);
+  }
+
+  .dashboard-sidebar.open {
+    transform: translateX(0);
+    position: fixed;
+    z-index: 1000;
+  }
+
+  .dashboard-main-content {
+    margin-left: 0;
+    width: 100%;
+  }
+
+  .hamburger {
+    display: block;
+  }
+
+  .carts-dashboard {
+    flex-direction: column; /* stack charts */
+  }
+
+  .pie-dashboard {
+    width: 100%;
+    display: flex;
+    justify-content: center;
+  }
+}
+
+/* Mobile View */
+@media (max-width: 576px) {
+  .dashboard-main {
+    padding: 10px;
+  }
+
+  .pie-dashboard {
+    width: 100%;
+  }
+}
