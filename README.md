@@ -1,3 +1,8 @@
+
+<img width="1900" height="920" alt="dashboard" src="https://github.com/user-attachments/assets/12b6b4a0-c48b-41fc-b2fe-94a12ac503b6" />
+
+
+
 inventory-dashboard/
 │
 ├── public/
